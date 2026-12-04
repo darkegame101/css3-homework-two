@@ -1,0 +1,103 @@
+/* Body styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 115%;
+  color: #1a1a1a;
+  background-color: #ffffff;
+}
+
+/* Skip to Main Content link (WCAG AAA contrast on white background) */
+.skip-link {
+  color: #0b4a8b;
+}
+
+.skip-link:visited {
+  color: #4a1d7a;
+}
+
+/* Header styling */
+header {
+  background-color: #d8e6f3;
+}
+
+/* Nav styling: inline-block and ~80% width */
+nav {
+  background-color: #143656;
+  display: inline-block;
+  width: 80%;
+}
+
+/* Descendant selector: style only the image inside nav */
+nav img {
+  width: 10%;
+}
+
+/* High-contrast links inside nav (WCAG AAA) */
+nav a,
+nav a:visited {
+  color: #ffffff;
+}
+
+/* Main styling */
+main {
+  background-color: #f7f9fc;
+  font-size: 110%;
+  color: #1a1a1a;
+}
+
+/* Footer styling */
+footer {
+  background-color: #dce4ec;
+  color: #1a1a1a;
+}
+
+/* High-contrast links inside main and footer (WCAG AA/AAA) */
+main a,
+footer a {
+  color: #0b4a8b;
+}
+
+main a:visited,
+footer a:visited {
+  color: #4a1d7a;
+}
+
+/* Commented out existing li styling for Homework Two
+li {
+  display: inline-block;
+  width: 25%;
+}
+*/
+
+/* Heading styling */
+h1 {
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #0d2b45;
+}
+
+/* Paragraph styling */
+p {
+  line-height: 1.6;
+}
+
+/* Grid class: two-column grid (~40% each) with alignment and row-gap */
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: space-around;
+  align-items: center;
+  row-gap: 20px;
+}
+
+/* Descendant selector: style only images inside .grid */
+.grid img {
+  width: 100%;
+}
+
+/* Flex class: wrap and justify-content */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
